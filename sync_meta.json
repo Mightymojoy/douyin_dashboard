@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "source": "飞书「抖音自营店铺数据源-新」",
-  "dataCutoff": "2026-12-14",
+  "dataCutoff": "2026-12-18",
   "dataEndInSource": "2026-12-31",
   "dataStart": "2026-01-01",
   "recordCount": 1095,
@@ -10,9 +10,9 @@
     "轻熟质享客": 365,
     "云端商务家": 365
   },
-  "futureRecords": 51,
-  "syncedAt": "2026-12-14 13:34",
+  "futureRecords": 39,
+  "syncedAt": "2026-12-18 16:28",
   "updatedBy": "GitHub Actions",
   "note": "页面运行时读取本文件，用于显示真实的数据截止时间与同步状态。",
-  "warning": "源表有 51 行日期晚于今天（预填行），已从数据截止日期中排除"
+  "warning": "源表有 39 行日期晚于今天（预填行），已从数据截止日期中排除"
 }
